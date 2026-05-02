@@ -1,0 +1,6 @@
+airsim
+opencv-python
+ultralytics
+requests
+numpy
+scipy

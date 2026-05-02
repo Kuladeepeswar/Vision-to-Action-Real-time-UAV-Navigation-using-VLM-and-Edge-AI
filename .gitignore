@@ -1,0 +1,12 @@
+# Ignore the large virtual environment
+edge_client/airsim_env/
+airsim_env/
+
+# Ignore Python cache and logs
+**/__pycache__/
+*.log
+*.pyc
+
+# Ignore local OS files
+.DS_Store
+Thumbs.db

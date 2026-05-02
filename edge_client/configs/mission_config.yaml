@@ -1,0 +1,39 @@
+# ========================================================
+# IIT PATNA CAPSTONE: HYBRID VISION-TO-ACTION UAV
+# EDGE CLIENT CONFIGURATION
+# ========================================================
+
+network:
+  cloud_url: "http://localhost:8000"
+  timeout_nlp: 10
+  timeout_vlm: 15
+
+flight:
+  hold_altitude: -6.0          # Note: AirSim uses negative Z for upward altitude
+  search_yaw_rate: 30.0        # Degrees per second when doing a 360 search
+  approach_velocity: 1.5       # Default forward speed when approaching a target
+
+  # PID Tuning parameters for buttery-smooth flight tracking
+  pid_yaw:
+    kp: 0.08
+    ki: 0.001
+    kd: 0.02
+    max_out: 40.0
+    min_out: -40.0
+
+  pid_velocity:
+    kp: 1.2
+    ki: 0.05
+    kd: 0.2
+    max_out: 2.5
+    min_out: -2.5
+
+vision:
+  yolo_model: "yolov8n.pt"
+  yolo_confidence: 0.35
+  vlm_crop_size: 60            # Minimum pixel width required to trigger Florence-2
+
+fallback_mission:
+  intent: "find"
+  target: "car"
+  priority: "normal"

@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+transformers>=4.40.0
+torch
+torchvision
+pillow
+python-multipart
+einops
+timm
+accelerate
